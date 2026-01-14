@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "aws-sdk": "2.503.0"
+    "aws-sdk": "2.1693.0"
   },
   "name": "aws-nodejs",
   "description": "Application for encrypting objects inside a bucket.",
